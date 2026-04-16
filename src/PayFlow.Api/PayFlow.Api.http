@@ -1,0 +1,11 @@
+@PayFlow.Api_HostAddress = http://localhost:8080
+
+POST {{PayFlow.Api_HostAddress}}/payments
+Content-Type: application/json
+
+{
+  "amount": 120.50,
+  "currency": "BRL"
+}
+
+###

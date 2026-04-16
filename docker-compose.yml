@@ -1,0 +1,11 @@
+services:
+  payflow-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      PaymentProviders__FastPayAvailable: "true"
+      PaymentProviders__SecurePayAvailable: "true"
