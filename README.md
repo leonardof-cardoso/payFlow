@@ -27,10 +27,6 @@ API feita em **.NET 8** que processa pagamentos escolhendo automaticamente entre
 dotnet run --project src/PayFlow.Api/PayFlow.Api.csproj
 ```
 
-A API fica em `
-
-## Testando
-
 Pelo PowerShell:
 
 ```powershell
