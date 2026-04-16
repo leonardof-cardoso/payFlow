@@ -56,13 +56,6 @@ Resposta:
 - **SecurePay**: valor >= R$100 | taxa 2,99% + R$0,40
 - **Fallback**: se um cair, tenta o outro
 
-## Com Dockerhttp://localhost:8080`
-
-```bash
-docker compose up --build
-```
-
-> Separei porque cada provedor tem um contrato diferente. O FastPay usa `transaction_amount`, `payer.email` e `installments`. O SecurePay usa `amount_cents`, `currency_code` e `client_reference`. Entao deixei cada classe responsavel por montar seu proprio payload, e o service ficou responsavel so pela regra de negocio.
 
 ## O que eu melhoraria em um projeto real
 
