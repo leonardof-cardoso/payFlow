@@ -10,7 +10,7 @@ API feita em **.NET 8** que processa pagamentos escolhendo automaticamente entre
 4. Calcula a taxa de cada provedor
 5. Retorna o pagamento processado
 
-## Estrutura (entenda assim)
+## Estrutura 
 
 | Arquivo | O que faz |
 |---------|-----------|
